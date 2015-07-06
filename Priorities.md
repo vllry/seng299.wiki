@@ -1,7 +1,9 @@
 # Priorities listed in descending order
 
 **This** indicates something incomplete
+
 *This* indicates something with some missing functionality but that is still usable
+
 Normal text indicates something that is complete
 
 1. Registration
